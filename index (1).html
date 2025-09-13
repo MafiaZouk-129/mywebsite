@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brigadeiro Delights - Tilburg</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FFF5F5;
+        }
+        .brigadeiro-bg {
+            background: linear-gradient(135deg, #FCE4EC 0%, #F8BBD0 100%);
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+        .flavor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <i data-feather="heart" class="text-pink-500 mr-2"></i>
+                    <span class="font-semibold text-xl">Brigadeiro Delights</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-pink-600 font-medium">Home</a>
+                    <a href="#flavors" class="hover:text-pink-600">Flavors</a>
+                    <a href="#about" class="hover:text-pink-600">About</a>
+                    <a href="#contact" class="hover:text-pink-600">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="brigadeiro-bg py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Authentic Brazilian Brigadeiros</h1>
+                <p class="text-lg mb-8">Handcrafted with love in Tilburg. The perfect sweet treat for any occasion!</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://wa.me/31683630848?text=Hi%20there!%20I'd%20like%20to%20order%20some%20brigadeiros." 
+                       class="whatsapp-btn flex items-center justify-center px-6 py-3 rounded-full text-white font-medium">
+                        <i data-feather="message-circle" class="mr-2"></i> Order via WhatsApp
+                    </a>
+                    <a href="#flavors" class="bg-white text-pink-600 px-6 py-3 rounded-full font-medium flex items-center justify-center">
+                        <i data-feather="shopping-bag" class="mr-2"></i> Our Flavors
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <img src="http://static.photos/food/640x360/10" alt="Delicious brigadeiros" class="rounded-lg shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavors Section -->
+    <section id="flavors" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Our Delicious Flavors</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">Each brigadeiro is carefully crafted using premium ingredients. Prices range from €2.5 to €3 each.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Flavor 1 -->
+                <div class="flavor-card bg-white rounded-xl p-6 shadow-lg transition-all duration-300" data-aos="zoom-in">
+                    <div class="h-48 mb-4 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/20" alt="Classic Brigadeiro" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Classic Brigadeiro</h3>
+                    <p class="text-gray-600 mb-4">The traditional Brazilian favorite with rich chocolate flavor.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-pink-600">€2.75</span>
+                        <button class="bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-medium">Add to order</button>
+                    </div>
+                </div>
+                
+                <!-- Flavor 2 -->
+                <div class="flavor-card bg-white rounded-xl p-6 shadow-lg transition-all duration-300" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="h-48 mb-4 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/30" alt="Coconut Brigadeiro" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Coconut Delight</h3>
+                    <p class="text-gray-600 mb-4">Creamy coconut flavor covered with shredded coconut flakes.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-pink-600">€2.90</span>
+                        <button class="bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-medium">Add to order</button>
+                    </div>
+                </div>
+                
+                <!-- Flavor 3 -->
+                <div class="flavor-card bg-white rounded-xl p-6 shadow-lg transition-all duration-300" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="h-48 mb-4 overflow-hidden rounded-lg">
+                        <img src="http://static.photos/food/640x360/40" alt="Nutella Brigadeiro" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Nutella Dream</h3>
+                    <p class="text-gray-600 mb-4">Irresistible hazelnut flavor made with premium Nutella.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="font-bold text-pink-600">€3.00</span>
+                        <button class="bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-medium">Add to order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/people/640x360/50" alt="About our brigadeiros" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+                    <p class="text-gray-600 mb-4">Born and raised in Brazil, we've brought the authentic taste of brigadeiros to Tilburg, Netherlands. Our passion for traditional Brazilian sweets led us to create Brigadeiro Delights.</p>
+                    <p class="text-gray-600 mb-6">Each brigadeiro is handmade with love using only the finest ingredients, staying true to the original recipes while adding our own creative twists.</p>
+                    <div class="flex items-center">
+                        <div class="bg-pink-100 p-3 rounded-full mr-4">
+                            <i data-feather="map-pin" class="text-pink-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Based in Tilburg</h4>
+                            <p class="text-gray-600">Delivering sweet happiness to your doorstep</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+                <p class="max-w-2xl mx-auto text-gray-600">Have questions or want to place an order? Reach out to us!</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-gray-50 rounded-xl p-8 shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div data-aos="fade-right">
+                        <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                    <i data-feather="mail" class="text-pink-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Email</h4>
+                                    <a href="mailto:hdiogolima@gmail.com" class="text-gray-600 hover:text-pink-600">hdiogolima@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                    <i data-feather="phone" class="text-pink-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Phone</h4>
+                                    <a href="tel:0683630848" class="text-gray-600 hover:text-pink-600">06 83630848</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                    <i data-feather="message-circle" class="text-pink-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">WhatsApp</h4>
+                                    <a href="https://wa.me/31683630848?text=Hi%20there!%20I'd%20like%20to%20order%20some%20brigadeiros." 
+                                       class="text-gray-600 hover:text-pink-600">Message us directly</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <h3 class="text-xl font-bold mb-6">Send Us a Message</h3>
+                        <form class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:ring-pink-500 focus:border-pink-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:ring-pink-500 focus:border-pink-500">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:ring-pink-500 focus:border-pink-500"></textarea>
+                            </div>
+                            <button type="submit" class="bg-pink-600 text-white px-6 py-3 rounded-full font-medium hover:bg-pink-700 transition-colors">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-feather="heart" class="text-pink-500 mr-2"></i>
+                        <span class="font-semibold text-xl">Brigadeiro Delights</span>
+                    </div>
+                    <p class="text-gray-400">Bringing authentic Brazilian brigadeiros to Tilburg, Netherlands.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#flavors" class="text-gray-400 hover:text-white transition-colors">Flavors</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/31683630848?text=Hi%20there!%20I'd%20like%20to%20order%20some%20brigadeiros." class="bg-green-600 p-3 rounded-full hover:bg-green-700 transition-colors">
+                            <i data-feather="message-circle"></i>
+                        </a>
+                        <a href="mailto:hdiogolima@gmail.com" class="bg-pink-600 p-3 rounded-full hover:bg-pink-700 transition-colors">
+                            <i data-feather="mail"></i>
+                        </a>
+                        <a href="tel:0683630848" class="bg-blue-600 p-3 rounded-full hover:bg-blue-700 transition-colors">
+                            <i data-feather="phone"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Brigadeiro Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
